@@ -1,0 +1,203 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hebrom Siyum | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg,#0f172a,#1e293b);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+            .hero h1 span {
+                color: #38bdf8;
+            }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: #38bdf8;
+            color: #0f172a;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+            .btn:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 10px 25px rgba(56,189,248,.4);
+            }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            color: #38bdf8;
+        }
+
+        .about {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            color: #cbd5e1;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            transition: .3s;
+        }
+
+            .card:hover {
+                transform: translateY(-8px);
+            }
+
+            .card h3 {
+                margin-bottom: 15px;
+                color: #38bdf8;
+            }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact-box {
+            background: #1e293b;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+            .contact-box p {
+                margin: 10px 0;
+                color: #cbd5e1;
+            }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+
+        @media(max-width:768px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hero">
+            <h1>Hi, I'm <span>Hebrom Siyum</span></h1>
+            <p>Computer Science Student | Web Developer | Tech Enthusiast</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about">
+                <p>
+                    I'm Hebrom Siyum, a passionate Computer Science student with a strong
+                    interest in web development, software engineering, and modern technology.
+                    I enjoy building clean, responsive, and user-friendly digital experiences.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <p>Creating responsive and modern websites using HTML, CSS, JavaScript, and modern frameworks.</p>
+                </div>
+
+                <div class="card">
+                    <h3>UI/UX Design</h3>
+                    <p>Designing clean and professional interfaces that provide excellent user experiences.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Software Development</h3>
+                    <p>Building software solutions and exploring new technologies to solve real-world problems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact">
+                <div class="contact-box">
+                    <p><strong>Name:</strong> Hebrom Siyum</p>
+                    <p><strong>Email:</strong> hebromsiyum@gmail.com</p>
+                    <p><strong>Phone:</strong> +251 98 559 0407</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Hebrom Siyum. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
